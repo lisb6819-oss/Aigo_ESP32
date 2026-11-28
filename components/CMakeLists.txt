@@ -2,6 +2,7 @@ set(src_dirs
 			IIC
 			SPI
 			LCD
+			GPTIM
 			XL9555
             LED)
 
@@ -9,6 +10,7 @@ set(include_dirs
 			IIC
 			SPI
 			LCD
+			GPTIM
 			XL9555
             LED)
 
