@@ -11,6 +11,7 @@ void led_init(void)
 		.pull_down_en = GPIO_PULLDOWN_DISABLE,// Disable pull-down
 		.intr_type = GPIO_INTR_DISABLE        // Disable interrupts
 	};
+	gpio_set_level(GPIO_NUM_1, 1); 
 
 	error = gpio_config(&gpio_cfg);
 	if(error != ESP_OK)
