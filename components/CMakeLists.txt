@@ -1,7 +1,15 @@
 set(src_dirs
+			IIC
+			SPI
+			LCD
+			XL9555
             LED)
 
 set(include_dirs
+			IIC
+			SPI
+			LCD
+			XL9555
             LED)
 
 set(requires
