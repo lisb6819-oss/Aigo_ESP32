@@ -3,15 +3,15 @@
 #include "freertos/task.h"
 #include "driver/gpio.h"
 #include "led.h"
+#include "exti.h"
 
 void app_main(void)
 {
 	led_init();
+	exti_init();
 	while(1)
 	{
-		gpio_toggle(GPIO_NUM_1);
-		vTaskDelay(500);
-
+		vTaskDelay(1000);
 	}
 }
 

@@ -1,8 +1,12 @@
 set(src_dirs
-            LED)
+            LED
+			EXTI
+			)
 
 set(include_dirs
-            LED)
+            LED
+			EXTI
+			)
 
 set(requires
             driver)
